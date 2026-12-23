@@ -1,51 +1,51 @@
-# Metadata Extractor
+# 📂 Metadata Extractor
 
 A Streamlit web application for extracting file information, managing upload records, and analyzing uploaded files through an interactive dashboard.
 
-## About
+## 📌 About
 
-Metadata Extractor is a file analysis application built with Streamlit. It allows users to upload different types of files, view their available information, and keep track of uploaded files using an SQLite database.
+Metadata Extractor is a file analysis application built with Streamlit. It allows users to upload different types of files, explore their available information, and keep track of uploaded files using an SQLite database.
 
 The application supports image, audio, and PDF files, providing a simple interface for exploring file information and managing upload history.
 
-## Features
+## ✨ Features
 
-### Image Metadata
+### 🖼️ Image Metadata
 - Upload PNG, JPG, and JPEG images.
 - Preview uploaded images.
 - Extract available image information.
 - Display basic image properties, including format and dimensions.
 
-### Audio Metadata
+### 🎵 Audio Metadata
 - Upload MP3, OGG, and WAV files.
 - Play uploaded audio files.
 - Display available audio file information.
 
-### PDF Documents
+### 📄 PDF Documents
 - Upload PDF files.
 - Extract and display text from the first page.
 
-### Database Management
+### 🗄️ Database Management
 - Store uploaded file records in an SQLite database.
 - Track filenames, file types, file sizes, and upload dates.
 - View previously uploaded files.
 - Analyze upload records through database-based statistics and visualizations.
 
-## Supported File Types
+## 📁 Supported File Types
 
 | Category | Supported Formats |
 |---|---|
-| Images | PNG, JPG, JPEG |
-| Audio | MP3, OGG, WAV |
-| Documents | PDF |
+| 🖼️ Images | PNG, JPG, JPEG |
+| 🎵 Audio | MP3, OGG, WAV |
+| 📄 Documents | PDF |
 
-## Technologies
+## 🛠️ Technologies
 
-- Python
-- Streamlit
-- SQLite
+- 🐍 Python
+- 🎈 Streamlit
+- 🗄️ SQLite
 
-## Database Structure
+## 🗃️ Database Structure
 
 The application uses SQLite to store uploaded file records.
 
@@ -58,7 +58,7 @@ The application uses SQLite to store uploaded file records.
 | `Filesize` | Uploaded file size |
 | `Upload_data` | Upload date and time |
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
 Metadata-Extractor/
@@ -68,7 +68,7 @@ Metadata-Extractor/
 └── README.md
 ```
 
-## Installation
+## ⚙️ Installation
 
 1. Clone the repository:
 
@@ -90,9 +90,9 @@ pip install streamlit
 
 Install any additional Python packages required by the application.
 
-## Getting Started
+## 🚀 Getting Started
 
-Run the application with Streamlit:
+Run the application using Streamlit:
 
 ```bash
 streamlit run app.py
@@ -100,12 +100,12 @@ streamlit run app.py
 
 Open the local URL displayed in your terminal to access the application.
 
-## Project Status
+## 📌 Project Status
 
-Completed – File information extraction, upload history management, and database-based analysis.
+**Completed** – File information extraction, upload history management, and database-based analysis.
 
-## Author
+## 👨‍💻 Author
 
-**Mani-Jafari**
+**Your Name**
 
-[GitHub Profile](https://github.com/manij2007)
+[GitHub Profile](https://github.com/your-username)
