@@ -106,6 +106,6 @@ Open the local URL displayed in your terminal to access the application.
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Mani-Jafari**
 
-[GitHub Profile](https://github.com/your-username)
+[GitHub Profile](https://github.com/manij2007)
