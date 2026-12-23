@@ -29,7 +29,7 @@ It includes practical examples, data-driven applications, and experiments design
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Streamlit.git
+git clone https://github.com/manij2007/Streamlit.git
 ```
 
 Navigate to the project directory:
