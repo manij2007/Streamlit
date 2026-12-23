@@ -1,89 +1,124 @@
-# 📊 Advertising Insights Dashboard
+# 📊 Advertising Insights
 
-An interactive **Streamlit dashboard** for exploring advertising data and understanding how marketing investments across TV, radio, and newspaper relate to sales. The application combines Exploratory Data Analysis (EDA) with a Machine Learning section built around **Polynomial Regression**.
+**Marketing Analytics Dashboard & Sales Prediction**
+
+## 📌 About
+
+Advertising Insights is an interactive marketing analytics application built with **Python** and **Streamlit**.
+
+The project focuses on analyzing advertising investments across three major channels: **TV, Radio, and Newspaper**, and exploring their relationship with sales performance.
+
+It combines Exploratory Data Analysis (EDA) and Machine Learning to help users understand advertising data, discover patterns, visualize relationships, and predict sales using Polynomial Regression.
 
 ## ✨ Features
 
-### 🏠 Home Dashboard
-- Custom HTML/CSS hero banner and styled information panels.
-- Simple sidebar navigation between Home, Exploratory Data Analysis, and Machine Learning.
+### 📊 Exploratory Data Analysis (EDA)
 
-### 🔎 Exploratory Data Analysis (EDA)
-- Preview the dataset and inspect column data types.
-- Review descriptive statistics.
-- Explore feature distributions with interactive histogram selection.
-- Visualize advertising expenditure versus sales using scatter plots.
-- Examine feature relationships with a correlation heatmap.
+Explore the Advertising dataset through interactive statistical analysis and visualizations.
+
+- **DataFrame Overview** – Display the complete dataset.
+- **Data Types** – Examine the data types of each feature.
+- **Descriptive Statistics** – Explore statistical summaries using `describe()`.
+- **Histogram** – Visualize the distribution of advertising investments and sales.
+- **Scatter Plot** – Analyze relationships between advertising channels and sales.
+- **Correlation Heatmap** – Discover correlations between numerical features.
 
 ### 🤖 Machine Learning
-- Train a Polynomial Regression model to explore nonlinear relationships between advertising expenditure and sales.
-- Select input features and polynomial degree.
-- Compare actual and predicted sales.
-- Evaluate model performance using **R², MAE, and RMSE**.
 
-## 🧰 Tech Stack
+Predict sales using a Polynomial Regression model.
 
-- **Python**
-- **Streamlit** — interactive web application.
-- **Pandas** — data loading and analysis.
-- **Matplotlib & Seaborn** — data visualization.
-- **Scikit-learn** — machine learning and model evaluation.
-- **HTML & CSS** — custom interface styling.
+- Input advertising budgets for TV, Radio, and Newspaper.
+- Transform input features using Polynomial Features.
+- Apply feature scaling using a trained Scaler.
+- Generate sales predictions using a trained Machine Learning model.
+- Display predicted sales interactively.
 
-## 📁 Project Structure
+## 🛠️ Technologies
+
+- **Python** – Core programming language.
+- **Streamlit** – Interactive web application framework.
+- **Pandas** – Data manipulation and analysis.
+- **NumPy** – Numerical computing.
+- **Matplotlib** – Data visualization.
+- **Seaborn** – Statistical data visualization.
+- **Scikit-learn** – Machine Learning and Polynomial Regression.
+- **Joblib** – Loading trained Machine Learning models.
+
+## 📂 Project Structure
 
 ```text
-.
+Advertising-Insights/
+│
 ├── app.py
 ├── EDA_app.py
 ├── ML_app.py
+│
 ├── Advertising.csv
+│
+├── poly.pkl
+├── scaler.pkl
+├── model.pkl
+│
 └── README.md
 ```
 
-## 🚀 Getting Started
+## ⚙️ Installation
 
-### 1. Clone the Repository
-
-```bash
-git clone <your-repository-url>
-cd <your-project-folder>
-```
-
-### 2. Create a Virtual Environment
+**1. Clone the repository**
 
 ```bash
-python -m venv .venv
+git clone https://github.com/manij2007/Advertising-Insights.git
 ```
 
-Activate it on Windows:
-
-```bat
-.venv\Scripts\activate
-```
-
-### 3. Install Dependencies
+**2. Navigate to the project directory**
 
 ```bash
-pip install streamlit pandas matplotlib seaborn scikit-learn
+cd Advertising-Insights
 ```
 
-### 4. Prepare the Dataset
+**3. Install dependencies**
 
-Place `Advertising.csv` in the project directory and ensure the application loads it using the correct file path.
+```bash
+pip install streamlit pandas numpy matplotlib seaborn scikit-learn joblib
+```
 
-### 5. Run the Application
+**4. Run the application**
 
 ```bash
 streamlit run app.py
 ```
 
-Open the local URL displayed in your terminal to access the dashboard.
+## 🚀 Getting Started
 
-## 📈 Dataset
+After launching the application:
 
-The project uses an advertising dataset containing **TV**, **radio**, and **newspaper** advertising expenditure, alongside **sales**. These features are used to explore marketing patterns and build a regression model for sales prediction.
+1. Open the dashboard in your browser.
+2. Navigate through the sidebar menu.
+3. Select **Exploratory Data Analysis** to explore the dataset.
+4. Use the available visualizations to analyze advertising performance.
+5. Select **Machine Learning** to access the sales prediction interface.
+6. Enter advertising budgets and click **Predict Sales**.
 
-## 💡 Project Goal
+## 📈 Project Objectives
 
-Transform advertising data into meaningful insights through interactive visualizations, statistical
+- Understand the relationship between advertising expenditure and sales.
+- Explore data distributions and statistical characteristics.
+- Identify correlations between advertising channels.
+- Apply Polynomial Regression to sales prediction.
+- Build an interactive application for marketing data analysis.
+
+## 📌 Project Status
+
+**Version:** 1.0.0
+
+The project includes an interactive EDA dashboard and a Machine Learning sales prediction module.
+
+## 👨‍💻 Author
+
+**Mani**
+
+Exploring Data Science, Machine Learning, and Python application development.
+
+---
+
+⭐ Feel free to explore the project and its features!
