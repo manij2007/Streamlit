@@ -53,7 +53,6 @@ CodeKit features a clean and organized interface with:
 - **Streamlit** – Web application framework.
 - **CSS** – Custom interface styling.
 - **Pathlib** – File and path management.
-
 ## 📂 Project Structure
 
 ```text
@@ -69,13 +68,27 @@ CodeKit/
 │   ├── Text_Tools.py
 │   └── Markdown_Tools.py
 │
+├── utils/
+│   ├── encoding_utils.py
+│   ├── json_utils.py
+│   ├── regex_utils.py
+│   ├── security_utils.py
+│   ├── text_utils.py
+│   └── uuid_utils.py
+│
 ├── assets/
 │   └── style.css
 │
 └── README.md
 ```
 
-## ⚙️ Installation
+### 📁 Directory Overview
+
+- **`app.py`** – Main application entry point, navigation, homepage, and tool categories.
+- **`pages/`** – Contains the individual Streamlit pages for each group of developer tools.
+- **`utils/`** – Contains reusable Python utility modules responsible for the core logic and processing functions used by the pages.
+- **`assets/`** – Stores custom CSS styles used to customize the application interface.
+- **`README.md`** – Project documentation and setup instructions.## ⚙️ Installation
 
 **1. Clone the repository**
 
