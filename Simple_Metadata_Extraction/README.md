@@ -73,7 +73,7 @@ Metadata-Extractor/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/Metadata-Extractor.git
+git clone https://github.com/manij2007/Metadata-Extractor.git
 ```
 
 2. Navigate to the project directory:
