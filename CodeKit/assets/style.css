@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+:root{
+    --background: #0B1120;
+    --sidebar: #111827;
+    --card: #172033;
+    --primary: #8B5CF6;
+    --secondary: #38BDF8;
+    --text: #F8FAFC;
+    --muted: #94A3B8;
+}
+html, body, [class*="css"]{
+    font-family: 'Inter', sans-serif;
+}
+.stApp{
+    background-color: var(--background);
+    color: var(--text);
+}
+section[data-testid="stSidebar"]{
+    background-color: var(--sidebar);
+    border-right: 1px solid #263247;
+}
+section[data-testid="stSidebar"] h1{
+    color: var(--text);
+}
+.block-container{
+    padding-top: 2.5rem;
+    padding-bottom: 3rem;
+    max-width: 1250px;
+}
+h1, h2, h3{
+    color: var(--text) !important;
+}
+p, label{
+    color: var(--muted);
+}
+.stTextInput input{
+    background-color: var(--card);
+    color: var(--text);
+    border: 1px solid #334155;
+    border-radius: 10px;
+}
+.stTextInput input:focus{
+    border-color: var(--primary);
+}
+.stButton button{
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-weight: 600;
+}
+.stButton button:hover{
+    background-color: #7C3AED;
+    color: white;
+    border: none;
+}
+.tool-card{
+    background: var(--card);
+    border: 1px solid #263247;
+    border-radius: 14px;
+    padding: 22px;
+    min-height: 155px;
+    transition: 0.2s ease;
+}
+.tool-card:hover{
+    border-color: var(--primary);
+    transform: translateY(-3px);
+}
+.tool-icon{
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+.tool-title{
+    color: var(--text);
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+.tool-description{
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.6;
+}
+.section-label{
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
