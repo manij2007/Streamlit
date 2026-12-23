@@ -1,78 +1,111 @@
-# 📂 Metadata Extractor with Streamlit
+# Metadata Extractor
 
-A simple and interactive **file metadata extraction application** built with **Streamlit**.  
-This project allows users to upload different types of files, inspect their information, extract useful metadata, and monitor uploaded files through a simple analytics dashboard.
+A Streamlit web application for extracting file information, managing upload records, and analyzing uploaded files through an interactive dashboard.
 
-## 🚀 Features
+## About
 
-### 🖼️ Image Metadata
-- Upload `PNG`, `JPG`, and `JPEG` images
-- Preview uploaded images
-- Display basic file information
-- Extract image metadata including:
-  - Format
-  - Format description
-  - Dimensions
-  - Width and height
-  - Additional image information
+Metadata Extractor is a file analysis application built with Streamlit. It allows users to upload different types of files, view their available information, and keep track of uploaded files using an SQLite database.
 
-### 🎵 Audio Files
-- Upload `MP3`, `OGG`, and `WAV` files
-- Play uploaded audio directly inside the application
-- Display filename, file type, and file size
+The application supports image, audio, and PDF files, providing a simple interface for exploring file information and managing upload history.
 
-### 📄 PDF Documents
-- Upload PDF documents
-- Display basic file information
-- Read and extract text from the first page using **PyPDF2**
+## Features
 
-### 📊 Analytics & Monitoring
-Uploaded file information is stored in a local **SQLite database**.
+### Image Metadata
+- Upload PNG, JPG, and JPEG images.
+- Preview uploaded images.
+- Extract available image information.
+- Display basic image properties, including format and dimensions.
 
-The Analytics section provides:
-- A table containing uploaded file records
-- Filename, file type, file size, and upload time
-- File type distribution visualization
+### Audio Metadata
+- Upload MP3, OGG, and WAV files.
+- Play uploaded audio files.
+- Display available audio file information.
 
-## 🛠️ Technologies Used
+### PDF Documents
+- Upload PDF files.
+- Extract and display text from the first page.
+
+### Database Management
+- Store uploaded file records in an SQLite database.
+- Track filenames, file types, file sizes, and upload dates.
+- View previously uploaded files.
+- Analyze upload records through database-based statistics and visualizations.
+
+## Supported File Types
+
+| Category | Supported Formats |
+|---|---|
+| Images | PNG, JPG, JPEG |
+| Audio | MP3, OGG, WAV |
+| Documents | PDF |
+
+## Technologies
 
 - Python
 - Streamlit
-- Pandas
-- Pillow (PIL)
-- PyPDF2
 - SQLite
-- Matplotlib
-- Seaborn
 
-## ▶️ Run the Project
+## Database Structure
 
-Install the required dependencies:
+The application uses SQLite to store uploaded file records.
 
-```bash
-pip install streamlit pandas pillow PyPDF2 matplotlib seaborn
-```
+**Table: `Filestable`**
 
-Then start the Streamlit application:
+| Column | Description |
+|---|---|
+| `Filename` | Uploaded file name |
+| `Filetype` | File format or type |
+| `Filesize` | Uploaded file size |
+| `Upload_data` | Upload date and time |
 
-```bash
-streamlit run app.py
-```
-
-The application will automatically open in your browser.
-
-## 📁 Project Structure
+## Project Structure
 
 ```text
-Streamlit-Metadata-Extractor/
+Metadata-Extractor/
 │
 ├── app.py
 ├── Database.db
 └── README.md
 ```
 
-## 🎯 Project Purpose
+## Installation
 
-This project demonstrates how **Streamlit can be used to build interactive Python web applications** for file processing, metadata extraction, database storage, and simple data visualization.
+1. Clone the repository:
 
-It is a practical example of combining Python libraries with an easy-to-use web interface.
+```bash
+git clone https://github.com/your-username/Metadata-Extractor.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd Metadata-Extractor
+```
+
+3. Install Streamlit:
+
+```bash
+pip install streamlit
+```
+
+Install any additional Python packages required by the application.
+
+## Getting Started
+
+Run the application with Streamlit:
+
+```bash
+streamlit run app.py
+```
+
+Open the local URL displayed in your terminal to access the application.
+
+## Project Status
+
+Completed – File information extraction, upload history management, and database-based analysis.
+
+## Author
+
+**Mani-Jafari**
+
+[GitHub Profile](https://github.com/manij2007)
