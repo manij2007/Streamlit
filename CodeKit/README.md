@@ -88,12 +88,12 @@ CodeKit/
 - **`pages/`** – Contains the individual Streamlit pages for each group of developer tools.
 - **`utils/`** – Contains reusable Python utility modules responsible for the core logic and processing functions used by the pages.
 - **`assets/`** – Stores custom CSS styles used to customize the application interface.
-- **`README.md`** – Project documentation and setup instructions.## ⚙️ Installation
+- **`README.md`** – Project documentation and setup instructions.⚙️ Installation
 
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/CodeKit.git
+git clone https://github.com/manij2007/CodeKit.git
 ```
 
 **2. Navigate to the project directory**
