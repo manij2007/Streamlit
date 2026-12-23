@@ -90,6 +90,6 @@ Completed – Interactive data exploration and Iris flower species prediction.
 
 ## Author
 
-**Your Name**
+**Mani-Jafari**
 
-[GitHub Profile](https://github.com/your-username)
+[GitHub Profile](https://github.com/manij2007)
