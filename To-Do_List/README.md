@@ -1,121 +1,101 @@
-# ✨ To-Do List App
+# 📝 To-Do List
 
-A simple and intuitive task management web app built with **Streamlit** and **SQLite**. Organize your daily tasks, track their progress, and visualize your workload — all in one clean interface.
+An interactive task management application built with Python and Streamlit to help users organize daily tasks, track progress, and manage their schedules.
 
-> Organize your tasks. Stay focused. Get things done.
+## 📌 About
 
----
+To-Do List is a simple and intuitive task management application designed to help users stay organized and productive.
 
-## 📌 Features
+The application provides a CRUD-based interface for managing tasks, allowing users to create, view, update, and delete their tasks. It also uses an SQLite database to store task information and provides a visual overview of task statuses.
 
-- **Create** tasks with a description, a status, and a due date
-- **Read** all tasks in an interactive table
-- **Update** any existing task (text, status, and due date)
-- **Delete** tasks you no longer need
-- **Status overview** with a summary table and an interactive **pie chart** (Plotly)
-- **Persistent storage** using a local SQLite database — your tasks are saved between sessions
-- Clean, centered UI with a sidebar menu for easy navigation
+## ✨ Features
 
-### Task Statuses
+### ➕ Create Tasks
+- Add new tasks.
+- Assign a status to each task.
+- Set a due date for tasks.
 
-| Status  | Meaning                  |
-|---------|--------------------------|
-| To Do   | Not started yet          |
-| Doing   | Currently in progress    |
-| Done    | Completed                |
+### 📖 View Tasks
+- Display all saved tasks.
+- View task details in a structured table.
+- Explore task status statistics.
 
----
+### ✏️ Update Tasks
+- Select an existing task.
+- Edit task descriptions.
+- Change task statuses.
+- Update due dates.
 
-## 🛠️ Tech Stack
+### 🗑️ Delete Tasks
+- Select tasks for deletion.
+- Remove tasks from the database.
+- View the updated task list.
 
-| Tool        | Purpose                                  |
-|-------------|------------------------------------------|
-| Python 3.8+ | Core language                            |
-| Streamlit   | Web interface                            |
-| SQLite3     | Lightweight local database (built into Python) |
-| Pandas      | Data handling and tabular display        |
-| Plotly      | Interactive charts                       |
+### 📊 Task Analytics
+- Analyze task distribution by status.
+- Visualize task statuses using an interactive pie chart.
 
----
+### 🗄️ Database Management
+- Store task information using SQLite.
+- Manage task records through reusable database functions.
+- Maintain task descriptions, statuses, and due dates.
 
-## 📁 Project Structure
+## 🛠️ Technologies
 
-```
-.
-├── app.py          # Streamlit UI: pages, forms, tables, and charts
-├── modules.py      # Database layer: connection and CRUD functions
-├── data_base.db    # SQLite database (auto-created on first run)
+- 🐍 Python
+- 🎈 Streamlit
+- 🐼 Pandas
+- 📊 Plotly
+- 🗄️ SQLite
+
+## 📂 Project Structure
+
+```text
+To-Do-List/
+│
+├── app.py
+├── modules.py
+├── data_base.db
+│
 └── README.md
 ```
 
-### How the code is organized
+## ⚙️ Installation
 
-- **`app.py`** renders the interface. A sidebar menu switches between five pages: *Home, Create, Read, Update,* and *Delete*.
-- **`modules.py`** handles everything related to the database:
-
-| Function              | Description                                  |
-|-----------------------|----------------------------------------------|
-| `create_table()`      | Creates the `tasks_table` if it doesn't exist |
-| `add_data()`          | Inserts a new task                           |
-| `view_data()`         | Returns all tasks                            |
-| `view_unique_task()`  | Returns distinct task names                  |
-| `get_task()`          | Fetches a task by its name                   |
-| `edit_task()`         | Updates a task's text, status, and due date  |
-| `delete_data()`       | Deletes a task by its name                   |
-
-### Database Schema
-
-```sql
-CREATE TABLE IF NOT EXISTS tasks_table(
-    task TEXT,
-    task_status TEXT,
-    task_due_date Date
-);
-```
-
----
-
-## 🚀 Getting Started
-
-### 1. Clone the repository
+1. Clone the repository:
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/manij2007/To-Do-List.git
 ```
 
-### 2. (Optional) Create a virtual environment
+2. Navigate to the project directory:
 
 ```bash
-python -m venv venv
-source venv/bin/activate      # On Windows: venv\Scripts\activate
+cd To-Do-List
 ```
 
-### 3. Install dependencies
+3. Install the required libraries:
 
 ```bash
 pip install streamlit pandas plotly
 ```
 
-### 4. Run the app
+## 🚀 Getting Started
+
+Run the application using Streamlit:
 
 ```bash
 streamlit run app.py
 ```
 
-The app will open automatically in your browser at `http://localhost:8501`.
+Open the local URL displayed in your terminal to access the application.
 
----
+## 📌 Project Status
 
-## 🧭 Usage
+Completed – Task management with CRUD operations, SQLite database integration, and interactive task status visualization.
 
-1. **Home** – A short overview of the app.
-2. **Create** – Write your task, choose a status and a due date, then click **Add Task**.
-3. **Read** – Browse all your tasks in a table and check the **Task Status** section for a pie chart of your progress.
-4. **Update** – Pick a task from the dropdown, edit its details, and click **Update Task**.
-5. **Delete** – Select a task and click **Delete** to remove it.
+## 👨‍💻 Author
 
----
-## 📄 License
+**Mani-Jafari**
 
-This project is open source and available under the [MIT License](LICENSE).
+[GitHub Profile](https://github.com/manij2007)
